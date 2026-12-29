@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anas Khan weds Areej Akram</title>
+<meta property="og:title" content="Anas Khan weds Areej Akram">
+<meta property="og:description" content="Wedding invitation, 3rd, 4th & 5th February 2027">
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--iv:#fbf4e4;--mr:#6b0f1f;--gd:#b08d3c;--lg:#ecd58f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:500 19px/1.5 'Cormorant Garamond',Georgia,serif;background:var(--iv);color:#3d1a14;text-align:center;overflow-x:hidden}
+body.lock{overflow:hidden;height:100vh}
+main{max-width:480px;margin:auto}
+section{position:relative;padding:80px 22px;overflow:hidden;background:var(--iv) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' fill='none' stroke='%23b08d3c' stroke-opacity='.18'%3E%3Cpath d='M22 0L44 22 22 44 0 22z'/%3E%3Ccircle cx='22' cy='22' r='10'/%3E%3C/svg%3E")}
+.card{background:var(--iv);color:#3d1a14;border:2px solid var(--gd);outline:1px solid var(--gd);outline-offset:6px;border-radius:50% 50% 14px 14px/170px 170px 14px 14px;padding:80px 18px 34px}
+h2{font-size:34px;line-height:1.15;color:var(--mr);margin-bottom:14px}
+.nm{font:46px/1.3 'Great Vibes',cursive;color:var(--mr)}
+.ar{font:26px/2.2 Amiri,serif;direction:rtl;margin:14px 0}
+.or{color:var(--gd);font-size:26px;margin:10px 0}
+.btn{display:inline-block;margin-top:18px;padding:12px 28px;border:2px solid var(--lg);border-radius:40px;background:var(--mr);color:#fff;font:700 18px 'Cormorant Garamond',serif;text-decoration:none;cursor:pointer}
+.rv{opacity:0;transform:translateY(46px) scale(.96);transition:1s}
+.rv.in{opacity:1;transform:none}
+/* cover */
+#cover{position:fixed;inset:0;z-index:20;perspective:900px}
+.cur{position:absolute;top:0;bottom:0;width:50.5%;background:repeating-linear-gradient(90deg,#4a0713 0,#7d1326 24px,#4a0713 48px);transition:transform 2.2s cubic-bezier(.7,0,.25,1) .7s}
+.cur.l{left:0;border-right:4px double var(--gd)}
+.cur.r{right:0;border-left:4px double var(--gd)}
+.open .l{transform:translateX(-102%)}
+.open .r{transform:translateX(102%)}
+#front{position:absolute;inset:18px;border:3px double var(--gd);border-radius:50% 50% 10px 10px/22% 22% 10px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--lg);transition:.7s}
+#front .nm{color:var(--lg);font-size:52px}
+.open #front{opacity:0;transform:scale(1.15)}
+.mini{height:24vh;max-width:90%}
+#seal{flex:none;margin-top:12px;width:120px;height:120px;border-radius:50%;border:6px ridge #d8b85a;background:radial-gradient(#f6e3a1,#a87f2b);color:var(--mr);font:700 22px 'Cormorant Garamond',serif;cursor:pointer;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.08);box-shadow:0 0 34px var(--lg)}}
+.lan{position:absolute;top:0;width:34px;transform-origin:top;animation:swing 3.5s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.p{position:fixed;top:-20px;z-index:25;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(50px,108vh) rotate(540deg)}}
+.scene{width:100%;margin:18px 0}
+.pop{transform:scale(0);transform-origin:bottom;transform-box:fill-box;transition:1s cubic-bezier(.3,1.6,.5,1) .5s}
+.in .pop{transform:scale(1)}
+.heart{position:relative;width:300px;height:270px;margin:20px auto}
+.heart>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 26px 30px;background:#fffaf0;clip-path:path('M150 265C60 200 0 145 0 80C0 35 35 5 75 5C110 5 138 25 150 55C162 25 190 5 225 5C265 5 300 35 300 80C300 145 240 200 150 265Z')}
+.heart canvas{position:absolute;inset:0;touch-action:none;cursor:pointer;transition:opacity 1s}
+.grid{display:flex;gap:8px;justify-content:center}
+.grid div{flex:1;background:var(--mr);color:var(--lg);border:2px solid var(--gd);border-radius:40px 40px 8px 8px;padding:18px 0 10px;font-size:14px}
+.grid b{display:block;font-size:32px}
+.ev h2{font-size:44px}
+.meh{background:linear-gradient(#f7b500,#f47b20 45%,#2f7d32)}
+.bar{background:radial-gradient(circle at top,#8f1830,#3c0410)}
+.wal{background:linear-gradient(#fffdf6,#ead9ae)}
+.meh h2{color:#1f6b2a}
+.bunt{position:absolute;top:0;left:0;right:0;height:30px;background:conic-gradient(from 150deg at 50% 100%,transparent,transparent) ,repeating-linear-gradient(90deg,#e91e63 0 30px,#ffd400 30px 60px,#1f8a3b 60px 90px);clip-path:polygon(0 0,100% 0,96% 100%,92% 20%,88% 100%,84% 20%,80% 100%,76% 20%,72% 100%,68% 20%,64% 100%,60% 20%,56% 100%,52% 20%,48% 100%,44% 20%,40% 100%,36% 20%,32% 100%,28% 20%,24% 100%,20% 20%,16% 100%,12% 20%,8% 100%,4% 20%,0 100%)}
+.ic{font-size:46px}
+hr{border:0;border-top:1px solid var(--gd);margin:14px 30px}
+a.tel{display:block;color:var(--mr);text-decoration:none;font-weight:700;padding:10px;border:1px solid var(--gd);border-radius:30px;margin-top:10px}
+input,textarea{width:100%;padding:12px;margin-top:10px;border:1px solid var(--gd);border-radius:10px;background:#fff;color:#3d1a14;font:18px 'Cormorant Garamond',serif}
+#wishes p{margin-top:12px;padding:10px;border-left:3px solid var(--gd);text-align:left;overflow-wrap:anywhere}
+.end{background:#4a0713;color:var(--lg);min-height:90vh}
+.end .nm{color:var(--lg)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body class="lock">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="groom">
+ <path d="M-16 240h13v36h-13zM3 240h13v36H3z" fill="#fff4d6"/><path d="M-20 274h18v7h-18zM2 274h18v7H2z" fill="#8a6a24"/>
+ <path d="M-22 150Q0 138 22 150L30 248H-30Z" fill="#f3e6c4" stroke="#b08d3c" stroke-width="3"/>
+ <path d="M0 150v96" stroke="#6b0f1f" stroke-width="5" stroke-dasharray="2 11"/><path d="M-20 150Q-6 200-28 232" stroke="#8f1830" stroke-width="9" fill="none"/>
+ <circle cy="122" r="23" fill="#e8b48c"/>
+ <path d="M-25 115Q-28 78 0 80Q28 78 25 115Q0 99-25 115Z" fill="#8f1830" stroke="#d8b85a" stroke-width="3"/><path d="M0 82q4-22 14-20q-2 12-10 22" fill="#ecd58f"/><circle cy="96" r="5" fill="#ecd58f"/>
+ <path d="M-25 112v34M25 112v34" stroke="#d8b85a" stroke-width="5" stroke-dasharray="3 3"/>
+ <path d="M-12 123q4-5 8 0M4 123q4-5 8 0M-8 134q8 7 16 0" stroke="#3d1a14" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g>
+<g id="bride">
+ <path d="M0 90Q-36 92-34 150L-44 232Q-22 215-20 150H20Q22 215 44 232L34 150Q36 92 0 90Z" fill="#8f1830" stroke="#d8b85a" stroke-width="3"/>
+ <path d="M-20 148Q0 140 20 148L17 188H-17Z" fill="#a5122c"/>
+ <path d="M-17 186H17L48 280H-48Z" fill="#a5122c" stroke="#d8b85a" stroke-width="4"/><path d="M-41 262H41M-33 238H33" stroke="#d8b85a" stroke-width="3" stroke-dasharray="3 6"/>
+ <circle cy="122" r="22" fill="#f0c09a"/><path d="M-23 122Q-24 94 0 98Q24 94 23 122Q14 104 0 106Q-14 104-23 122Z" fill="#3d1a14"/>
+ <path d="M0 98v13" stroke="#d8b85a" stroke-width="2"/><circle cy="113" r="4" fill="#ecd58f"/><circle cx="-22" cy="134" r="4" fill="#ecd58f"/><circle cx="22" cy="134" r="4" fill="#ecd58f"/>
+ <path d="M-12 124q4 4 8 0M4 124q4 4 8 0M-7 135q7 6 14 0" stroke="#3d1a14" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+ <path d="M-17 148Q0 176 17 148" stroke="#ecd58f" stroke-width="4" fill="none"/>
+</g>
+<g id="arch">
+ <path d="M30 290V130Q35 70 100 55Q145 45 160 10Q175 45 220 55Q285 70 290 130V290" fill="#fff8e6" stroke="#b08d3c" stroke-width="7"/>
+ <g fill="#b08d3c"><ellipse cx="160" cy="276" rx="34" ry="9"/><path d="M156 275v-35h8v35z"/><ellipse cx="160" cy="240" rx="18" ry="5"/></g>
+ <path d="M160 238q-22-30-30 10M160 238q22-30 30 10M160 238v-22" fill="none" stroke="#5bb6d6" stroke-width="3" stroke-dasharray="5 4"/>
+</g>
+<g id="hands" fill="none" stroke-linecap="round">
+ <path d="M128 158Q138 196 158 202" stroke="#e6d3a3" stroke-width="11"/><path d="M192 158Q182 196 162 202" stroke="#8f1830" stroke-width="11"/>
+ <circle cx="156" cy="202" r="6" fill="#e8b48c"/><circle cx="164" cy="202" r="6" fill="#f0c09a"/>
+</g>
+<g id="flowers" font-size="26" text-anchor="middle"><text x="35" y="288">🌹</text><text x="285" y="288">🌹</text><text x="40" y="130">🌸</text><text x="280" y="130">🌸</text><text x="160" y="62">🌺</text></g>
+</defs></svg>
+<div id="cover">
+ <div class="cur l"></div><div class="cur r"></div>
+ <div id="front">
+  <div class="nm">Anas Khan</div><div>weds</div><div class="nm">Areej Akram</div>
+  <svg class="mini" viewBox="0 0 320 300" role="img" aria-label="Cartoon groom Anas Khan and bride Areej Akram holding hands under a Mughal arch"><use href="#arch"/><g><use href="#groom" x="108"/></g><g><use href="#bride" x="212"/></g><g><use href="#hands"/></g><use href="#flowers"/></svg>
+  <button id="seal">Tap to Open</button>
+ </div>
+</div>
+
+<main id="main">
+<section><div class="card rv">
+ <p class="ar" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+ <p class="ar" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+ <p>"And of His signs is that He created for you spouses from among yourselves, that you may find tranquillity in them, and He placed between you love and mercy."</p>
+ <p><b>Surah Ar-Rum, 30:21</b></p><div class="or">❁</div>
+ <p>"May Allah bless this union with love, mercy, happiness and barakah, and keep the couple united in faith and joy. Ameen."</p>
+</div></section>
+
+<section><div class="rv">
+ <h2>We're getting married</h2>
+ <div class="nm">Anas Khan</div><p>Son of Mr. &amp; Mrs. Naveed Khan</p>
+ <div class="or">weds</div><div class="nm">Areej Akram</div>
+ <svg class="scene" viewBox="0 0 320 300" role="img" aria-label="Cartoon groom Anas Khan and bride Areej Akram holding hands under a Mughal arch"><use href="#arch"/><g class="pop"><use href="#groom" x="108"/></g><g class="pop"><use href="#bride" x="212"/></g><g class="pop"><use href="#hands"/></g><use href="#flowers"/></svg>
+</div></section>
+
+<section><div class="rv">
+ <h2>Scratch to Reveal</h2>
+ <div class="heart"><div><h2>You're Invited!</h2><b>3rd, 4th &amp; 5th February 2027</b></div><canvas id="sc" width="300" height="270" aria-label="Scratch to Reveal"></canvas></div>
+ <a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Anas+Khan+weds+Areej+Akram&dates=20270203/20270206">Save the Date</a>
+</div></section>
+
+<section><div class="rv">
+ <h2>Counting Down to Forever</h2>
+ <div class="grid"><div><b id="d">0</b>Days</div><div><b id="h">0</b>Hours</div><div><b id="m">0</b>Minutes</div><div><b id="s">0</b>Seconds</div></div>
+</div></section>
+
+<section class="ev meh"><div class="bunt"></div><div class="card rv">
+ <div class="ic">🌼🪘🌼</div><h2>Mehndi</h2>
+ <svg width="120" height="200" viewBox="-50 60 100 225" role="img" aria-label="Cartoon groom"><use href="#groom"/></svg>
+ <p>With the blessings of Allah, we cordially invite you to the Mehndi of</p>
+ <div class="nm">Anas Khan</div><hr>
+ <p><b>Date:</b> Wednesday, 3rd February 2027</p>
+ <p><b>Program:</b><br>Guest Arrival 7:00 PM<br>Dinner 8:30 PM</p>
+ <p><b>Venue:</b> Farmhouse</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/DzeiVN5Xz3aHzBbw8?g_st=aw">📍 Open Location</a>
+</div></section>
+
+<section class="ev bar"><div class="card rv">
+ <svg class="scene" viewBox="0 0 320 300" role="img" aria-label="Cartoon groom Anas Khan and bride Areej Akram holding hands under a Mughal arch"><use href="#arch"/><g><use href="#groom" x="108"/></g><g><use href="#bride" x="212"/></g><g><use href="#hands"/></g><use href="#flowers"/></svg>
+ <h2>Baraat</h2>
+ <p>With the blessings of Allah, we cordially invite you to the Baraat of</p>
+ <div class="nm">Anas Khan<br>weds<br>Areej Akram</div><hr>
+ <p><b>Date:</b> Thursday, 4th February 2027</p>
+ <p><b>Program Timeline:</b><br>Guest Arrival 7:00 PM<br>Dinner 8:30 PM<br>Rukhsati 9:45 PM</p>
+ <p><b>Venue:</b> GRAND EMPIRE MARQUEE</p>
+ <p><b>Address:</b> Plot #88/3, Tufail Road, Circular Sadar, Dubai Chowk, Lahore Cantt.</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/JRML6LUpCdtpT3nA7?g_st=ic">📍 Open Location</a>
+</div></section>
+
+<section class="ev wal"><div class="card rv">
+ <div class="ic">🕊️🤍🕊️</div><h2>Walima</h2>
+ <svg class="scene" viewBox="0 0 320 300" role="img" aria-label="Cartoon groom Anas Khan and bride Areej Akram holding hands under a Mughal arch"><use href="#arch"/><g><use href="#groom" x="108"/></g><g><use href="#bride" x="212"/></g><g><use href="#hands"/></g><use href="#flowers"/></svg>
+ <p>With the blessings of Allah, we cordially invite you to the Walima of</p>
+ <div class="nm">Anas Khan<br>weds<br>Areej Akram</div><hr>
+ <p><b>Date:</b> Friday, 5th February 2027</p>
+ <p><b>Program:</b><br>Guest Arrival 7:00 PM<br>Dinner 8:30 PM</p>
+ <p><b>Venue:</b> THE HALLMARK EVENTS</p>
+ <p><b>Address:</b> Pine Avenue Road, Lahore</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/PJd5oVGrQ98VCzFB6?g_st=ic">📍 Open Location</a>
+</div></section>
+
+<section><div class="card rv">
+ <h2>Looking Forward:</h2><p>Mr. &amp; Mrs. Naveed Khan</p><hr>
+ <h2>Hosted By:</h2>
+ <a class="tel" href="tel:+923154230098">Naveed Khan<br>+92 315 4230098</a>
+ <a class="tel" href="tel:03219100022">Khurram Khan<br>0321 9100022</a>
+ <a class="tel" href="tel:03274645285">Sameed Khan<br>0327 4645285</a>
+</div></section>
+
+<section><div class="rv">
+ <h2>Dua &amp; Wishes</h2>
+ <input id="wn" placeholder="Your name" aria-label="Your name">
+ <textarea id="wm" rows="4" placeholder="Your dua or message for the couple" aria-label="Your dua or message"></textarea>
+ <button class="btn" id="send">Send on WhatsApp</button>
+ <div id="wishes" aria-live="polite"></div>
+ <a class="btn" target="_blank" rel="noopener" href="https://wa.me/923124376589">Confirm on WhatsApp</a>
+</div></section>
+
+<section class="end"><div class="rv">
+ <div class="ic">🕌</div>
+ <h2 style="color:var(--lg)">We look forward to celebrating with you</h2>
+ <div class="nm">Anas Khan &amp; Areej Akram</div>
+</div></section>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+$('main').inert=true;
+// lanterns
+document.querySelectorAll('section,#front').forEach(el=>['7%','84%'].forEach((x,i)=>{
+ el.insertAdjacentHTML('beforeend',`<svg class="lan" style="left:${x};animation-delay:-${i*2}s" viewBox="0 0 30 80"><path d="M15 0v30" stroke="#b08d3c"/><path d="M8 36l7-8 7 8 5 20-7 14h-10l-7-14z" fill="#ffd66b" stroke="#8a6a24" stroke-width="2"/><path d="M15 36v34M3 56h24" stroke="#8a6a24"/></svg>`)}));
+// petals and sparkles
+function drop(c){const e=document.createElement('i');e.className='p';e.textContent=c||['🌸','✨','❀','✦'][Math.random()*4|0];
+ const t=4+Math.random()*5;e.style.cssText=`left:${Math.random()*100}vw;font-size:${10+Math.random()*12}px;color:#d4a93c;animation-duration:${t}s`;
+ document.body.append(e);setTimeout(()=>e.remove(),t*1000)}
+const burst=()=>{for(let i=0;i<60;i++)setTimeout(drop,i*30,['🎉','✨','🌸','✦'][i%4])};
+// original soft melody, rendered to audio and played by a normal player
+function makeTrack(){const R=22050,step=.42,tune=[294,0,370,392,440,0,440,494,440,392,370,0,330,370,294,0,440,0,494,554,587,0,554,494,440,494,392,370,330,392,294,0],N=Math.round(R*step*tune.length),d=new Float32Array(N);
+ const add=(f,at,len,v)=>{for(let i=0;i<len*R;i++){const t=i/R,e=Math.min(1,t/.03)*Math.exp(-4*t/len)*Math.min(1,(len-t)/.05);
+  d[(Math.round(at*R)+i)%N]+=v*e*(Math.sin(6.2832*f*t)+.3*Math.sin(12.5664*f*t))}};
+ tune.forEach((f,i)=>{if(f){add(f,i*step,1.5,.26);add(f*2,i*step,.5,.05)}
+  if(i%8==0){add(146.8,i*step,3.4,.13);add(220,i*step,3.4,.07)}
+  if(i%4==0)add(82,i*step,.25,.22);if(i%4==2||i%8==7)add(196,i*step,.12,.1)});
+ const b=new DataView(new ArrayBuffer(44+N*2)),w=(o,t)=>[...t].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));
+ w(0,'RIFF');b.setUint32(4,36+N*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);
+ b.setUint32(24,R,true);b.setUint32(28,R*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,N*2,true);
+ d.forEach((v,i)=>b.setInt16(44+i*2,Math.max(-1,Math.min(1,v))*32767,true));
+ return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+const song=new Audio(makeTrack());song.loop=true;
+function music(){song.play().catch(()=>document.addEventListener('click',music,{once:true}))}
+let resume=false;
+document.addEventListener('visibilitychange',()=>{if(document.hidden){resume=!song.paused;song.pause()}else if(resume)music()});
+$('seal').onclick=function(){this.disabled=true;$('cover').classList.add('open');music();burst();
+ setTimeout(()=>{$('cover').remove();document.body.classList.remove('lock');$('main').inert=false;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(e=>io.observe(e));setInterval(drop,650)},3000)};
+// scratch heart
+const c=$('sc'),x=c.getContext('2d'),heart=new Path2D('M150 265C60 200 0 145 0 80C0 35 35 5 75 5C110 5 138 25 150 55C162 25 190 5 225 5C265 5 300 35 300 80C300 145 240 200 150 265Z');
+const gr=x.createLinearGradient(0,0,300,270);['#9c7424','#f7e39a','#b08d3c','#f1d679','#8c661c'].forEach((col,i)=>gr.addColorStop(i/4,col));
+x.fillStyle=gr;x.fill(heart);x.save();x.clip(heart);x.fillStyle='#fff8';for(let i=0;i<600;i++)x.fillRect(Math.random()*300,Math.random()*270,2,2);x.restore();
+x.fillStyle='#6b0f1f';x.textAlign='center';x.font='bold 26px Georgia';x.fillText('Scratch to Reveal',150,120);
+let downNow=false,count=0,done=false;
+function scratch(e){if(!downNow||done)return;const r=c.getBoundingClientRect();x.globalCompositeOperation='destination-out';x.beginPath();
+ x.arc((e.clientX-r.left)*300/r.width,(e.clientY-r.top)*270/r.height,24,0,7);x.fill();
+ if(++count>45){done=true;c.style.opacity=0;c.style.pointerEvents='none';burst()}}
+c.onpointerdown=e=>{downNow=true;scratch(e)};c.onpointermove=scratch;onpointerup=onpointercancel=()=>downNow=false;
+// countdown
+const target=new Date('2027-02-03T19:00:00+05:00');
+function tick(){let t=Math.max(0,(target-Date.now())/1000|0);$('d').textContent=t/86400|0;$('h').textContent=t/3600%24|0;$('m').textContent=t/60%60|0;$('s').textContent=t%60}
+tick();setInterval(tick,1000);
+// wishes
+$('send').onclick=()=>{const a=$('wn').value.trim(),b=$('wm').value.trim();
+ if(!a||!b){$('wishes').textContent='Please write your name and your message.';return}
+ const p=document.createElement('p');p.textContent=a+': '+b;$('wishes').replaceChildren(p);
+ window.open('https://wa.me/923124376589?text='+encodeURIComponent('Assalamualaikum, this is '+a+'. My dua for Anas Khan & Areej Akram: '+b),'_blank')};
+</script>
+</body>
+</html>
